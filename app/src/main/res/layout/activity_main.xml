@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_black"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_header"
+            android:padding="12dp"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Hello World"
+                android:textColor="@color/text_white"
+                android:textSize="24sp"
+                android:textStyle="bold|italic" />
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_gear" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:background="@drawable/bg_neon_frame"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="MOBILE LEGENDS&#10;BANG BANG"
+                android:textColor="@color/text_white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="///" android:textColor="@color/neon_purple" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PLAYOUT" android:textColor="@color/text_white" android:textSize="20sp" android:textStyle="bold|italic" android:paddingHorizontal="12dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="///" android:textColor="@color/neon_purple" android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <LinearLayout android:id="@+id/cardDroneX1" android:layout_width="0dp" android:layout_height="86dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:background="@drawable/bg_drone_card_on">
+                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@drawable/ic_dragon" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DRONE X1" android:textColor="@color/text_white" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDroneX1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ready" android:textColor="@color/green_ready" android:textSize="13sp" android:textStyle="bold|italic" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/cardDroneX2" android:layout_width="0dp" android:layout_height="86dp" android:layout_weight="1" android:layout_marginStart="6dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:background="@drawable/bg_drone_card_on">
+                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@drawable/ic_dragon" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DRONE X2" android:textColor="@color/text_white" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDroneX2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ready" android:textColor="@color/green_ready" android:textSize="13sp" android:textStyle="bold|italic" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout android:id="@+id/cardDroneX3" android:layout_width="0dp" android:layout_height="86dp" android:layout_weight="1" android:layout_marginEnd="6dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:background="@drawable/bg_drone_card_on">
+                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@drawable/ic_dragon" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DRONE X3" android:textColor="@color/text_white" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDroneX3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ready" android:textColor="@color/green_ready" android:textSize="13sp" android:textStyle="bold|italic" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/cardDroneX4" android:layout_width="0dp" android:layout_height="86dp" android:layout_weight="1" android:layout_marginStart="6dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:background="@drawable/bg_drone_card_on">
+                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@drawable/ic_dragon" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DRONE X4" android:textColor="@color/text_white" android:textSize="15sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvDroneX4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ready" android:textColor="@color/green_ready" android:textSize="13sp" android:textStyle="bold|italic" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardSizukuPaste"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_sizuku_card"
+            android:padding="14dp"
+            android:layout_marginBottom="14dp">
+
+            <ImageView android:layout_width="42dp" android:layout_height="42dp" android:src="@drawable/ic_sizuku" />
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sizuku AI" android:textColor="@color/text_white" android:textSize="17sp" android:textStyle="bold|italic" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Paste MLBB Drone View File" android:textColor="@color/text_soft" android:textSize="13sp" />
+                <TextView android:id="@+id/tvSizukuStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Use Sizuku to paste file inside Mobile Legends for MLBB Drone View." android:textColor="@color/text_soft" android:textSize="11sp" android:layout_marginTop="2dp" />
+            </LinearLayout>
+
+            <ImageView android:id="@+id/btnPaste4x" android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/bg_drone_card" android:padding="8dp" android:src="@drawable/ic_folder_up" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnStopDrone"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_stop_btn"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <ImageView android:layout_width="40dp" android:layout_height="40dp" android:src="@drawable/ic_stop" />
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="STOP DRONE" android:textColor="@color/text_white" android:textSize="24sp" android:textStyle="bold|italic" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="///" android:textColor="@color/neon_purple" android:textSize="18sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OPEN MLBB" android:textColor="@color/text_white" android:textSize="20sp" android:textStyle="bold|italic" android:paddingHorizontal="12dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="///" android:textColor="@color/neon_purple" android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="84dp"
+            android:background="@drawable/bg_neon_frame"
+            android:layout_marginBottom="14dp">
+
+            <com.ollie.mlbbdroneui.SlideToOpenView
+                android:id="@+id/slideToOpen"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>
