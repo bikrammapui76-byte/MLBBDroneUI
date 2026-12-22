@@ -23,7 +23,20 @@ jobs:
         run: echo "sdk.dir=$ANDROID_HOME" > local.properties
 
       - name: Build Debug APK
-        run: gradle assembleDebug --no-daemon --stacktrace --info
+        run: |
+          set +e
+          gradle assembleDebug --no-daemon --stacktrace 2>&1 | tee build.log
+          EC=${PIPESTATUS[0]}
+          echo "=== ERROR EXTRACT ==="
+          grep -n -A 20 -E "FAILURE:|What went wrong:|Could not|error:|Unsupported|SDK location" build.log | head -n 80 || true
+          exit $EC
+
+      - name: Upload build log
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
 
       - uses: actions/upload-artifact@v4
         if: success()
